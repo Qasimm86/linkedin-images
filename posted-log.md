@@ -1,3 +1,4 @@
 # LinkedIn posts log (Prime Edge page)
 
 - 2026-11-29 16:00 PKT | Drones x Cyber Security | "The update server is part of the airframe" (Quantum Systems Qbase malicious update, Bundeswehr grounding) | https://www.theregister.com/security/2026/11/13/quantum-systems-drones-back-in-the-air-after-malware-scare/5309658 https://militarnyi.com/en/news/cyberattack-on-quantum-systems-hackers-attempted-to-infect-updates-for-drones-used-by-ukraine-in-particular/
+- 2026-11-29 22:46 PKT | IT Services | "One quiet system can stop the whole schedule" (Delta weight-and-balance system outage, 22 Nov, 1,500+ flights delayed) | https://abcnews.com/US/equipment-outage-atlanta-causes-1300-delta-flight-delays/story?id=138360900 https://airlive.net/news/2026/11/22/delta-delays-more-than-1500-flights-nationwide-after-weight-and-balance-system-outage/
